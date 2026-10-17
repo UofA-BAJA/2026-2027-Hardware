@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "153c62c5-928c-4635-9eaf-5f6964fb3ab6")
 	(paper "A4")
+	(title_block
+		(title "Dashboard")
+		(date "2026-10-16")
+		(rev "2026-1")
+		(company "UAZ Baja Wildcat Racing")
+		(comment 1 "Adam Esch")
+	)
 	(lib_symbols
 		(symbol "Adafruit_CAN_BFF:Adafruit-CAN-BFF-SMD"
 			(pin_names
@@ -2318,10 +2325,6 @@
 		(uuid "51c327b9-27d4-4fbc-a375-56c9a1ac2e07")
 	)
 	(no_connect
-		(at 81.28 41.91)
-		(uuid "55dc6be3-a1cf-4020-9f5e-f90038e4611f")
-	)
-	(no_connect
 		(at 30.48 69.85)
 		(uuid "57eea804-3c4e-4e4e-a86d-31c27859546a")
 	)
@@ -2364,6 +2367,10 @@
 	(no_connect
 		(at 30.48 49.53)
 		(uuid "c30e2668-234e-42e6-9240-e562de0aca20")
+	)
+	(no_connect
+		(at 81.28 46.99)
+		(uuid "d6c533cc-8859-45b2-bb81-d3c7e35c96ae")
 	)
 	(no_connect
 		(at 163.83 68.58)
@@ -3101,30 +3108,6 @@
 			)
 		)
 	)
-	(global_label "CAN_INT"
-		(shape input)
-		(at 81.28 46.99 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7b2ef3ab-a8d9-493b-99e7-4230723a2519")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.8248 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "I2C_SCL"
 		(shape input)
 		(at 30.48 54.61 180)
@@ -3146,6 +3129,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "CAN_INT"
+		(shape input)
+		(at 81.28 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7fd23ed0-f5f3-4548-87ac-76934ec6b0c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.8248 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
