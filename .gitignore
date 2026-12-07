@@ -8,6 +8,7 @@
 _autosave-*
 fp-info-cache
 *.lock
+*.lck
 
 # KiCad Backups (Schematics and PCBs)
 *.kicad_pcb-bak
